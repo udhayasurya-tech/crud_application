@@ -1,0 +1,17 @@
+<<<<<<< HEAD
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+=======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+>>>>>>> a23b2dd8653e7531d4b42c542f552cc5e7985b93
+}
